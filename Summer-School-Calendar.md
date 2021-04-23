@@ -42,6 +42,6 @@ Day 5 (30th of July)
 
 > * 14.00 Coding activity (Sarah and Fede)
 
-> * 16.00 RSE Stories with Federico Nanni (15 mins talk and open discussion)
+> * 16.00 RSE Stories with Olivia Vane (15 mins talk and open discussion)
 
 > * 17.00 End of the day
