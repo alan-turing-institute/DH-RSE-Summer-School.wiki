@@ -12,9 +12,9 @@ Day 1 (26th of July)
 
 > * 13.00 DeezyMatch Overview (Kasra, Mariona and Fede)
 
-> * 13.30 Task overview
+> * 13.30 Gitflow overview (Kasra)
 
-> * 14.00 Coding activity
+> * 14.00 Coding activity (Kasra, Mariona and Fede)
 
 > * 16.00 RSE Stories with Giovanni Colavizza (15 mins talk and open discussion)
 
