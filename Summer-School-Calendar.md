@@ -28,9 +28,9 @@ Day 4 (29th of July)
 
 Day 5 (30th of July)
 
-> * 10.00 Intro and overview (Barbara)
+> * 10.00 Intro and overview (Fede / Barbara)
 
-> * 10.30 Talk: Jane Winters (To be confirmed)
+> * 10.30 Talk: Jane Winters
 
 > * 11.15 Talk: Dave De Roure
 
@@ -40,8 +40,8 @@ Day 5 (30th of July)
 
 > * 13.30 From Zero to Binder: Task overview  (Sarah and Fede)
 
-> * 14.00 Coding activity (Sarah and Fede)
+> * 14.00 Coding activity (Fede & Kaspar)
 
 > * 16.00 RSE Stories with Olivia Vane (15 mins talk and open discussion)
 
-> * 17.00 End of the day
+> * 17.00 End of the summer school (Fede)
