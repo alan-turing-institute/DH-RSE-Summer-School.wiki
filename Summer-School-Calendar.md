@@ -38,9 +38,9 @@ Day 5 (30th of July)
 
 > * 13.00 NLP & DH & RSE (Fede & Kaspar)
 
-> * 13.30 From Zero to Binder: Task overview  (Sarah and Fede)
+> * 13.30 From Zero to Binder (Sarah)
 
-> * 14.00 Coding activity (Fede & Kaspar)
+> * 14.30 Exercise activity (Sarah & Fede & Kaspar)
 
 > * 16.00 RSE Stories with Olivia Vane (15 mins talk and open discussion)
 
