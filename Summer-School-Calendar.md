@@ -4,15 +4,17 @@ Day 1 (26th of July)
 
 > * 10.00 Intro and overview (Fede)
 
-> * 10.30 Talk: Digital Humanities Research at the Turing (Barbara)
+> * 10.20 Talk: Digital Humanities Research at the Turing (Barbara)
 
-> * 11.15 Talk: RSE & Historical Research Working Together: Living with Machines (Ruth & Dave Beavan)
+> * 11.00 Short break
+
+> * 11.10 Talk: RSE & Historical Research Working Together: Living with Machines (Ruth & Dave Beavan)
 
 > * 12.00 Lunch break
 
 > * 13.00 DeezyMatch Overview (Kasra, Mariona and Fede)
 
-> * 13.30 Gitflow overview (Kasra)
+> * 13.30 Gitflow Overview (Kasra)
 
 > * 14.00 Coding activity (Kasra, Mariona and Fede)
 
@@ -30,9 +32,11 @@ Day 5 (30th of July)
 
 > * 10.00 Intro and overview (Fede / Barbara)
 
-> * 10.30 Talk: Jane Winters
+> * 10.20 Talk: Jane Winters
 
-> * 11.15 Talk: Dave De Roure
+> * 10.00 Short break
+
+> * 11.10 Talk: Dave De Roure
 
 > * 12.00 Lunch break
 
