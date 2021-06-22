@@ -28,6 +28,22 @@ Day 3 (28th of July)
 
 Day 4 (29th of July)
 
+> * 10.00 Intro and overview (Neil)
+
+> * 10.20 Talk: Software Development Life Cycle: Procedures and Documentation (Neil)
+
+> * 11.00 Short break
+
+> * 11.10 Talk: Design Integration (Ginestra Ferraro)
+
+> * 12:00 Lunch
+
+> * 13:00 Talk: Problem Projects
+
+> * 13:30 Exercises - Role play project planning
+
+> * 14:30 Review
+
 Day 5 (30th of July)
 
 > * 10.00 Intro and overview (Fede / Barbara)
