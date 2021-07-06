@@ -8,7 +8,7 @@ Day 1 (26th of July)
 
 > * 11.00 Short break
 
-> * 11.10 Talk: RSE & Historical Research Working Together: Living with Machines (Ruth & Dave Beavan)
+> * 11.10 Talk: RSE & Historical Research Working Together: Living with Machines (Ruth Ahnert & Dave Beavan)
 
 > * 12.00 Lunch break
 
@@ -65,17 +65,17 @@ Day 4 (29th of July)
 
 Day 5 (30th of July)
 
-> * 10.00 Intro and overview (Fede / Barbara)
+> * 10.00 Intro and overview (Fede)
 
-> * 10.20 Talk: Jane Winters
+> * 10.20 Talk: Dave De Roure
 
 > * 10.00 Short break
 
-> * 11.10 Talk: Dave De Roure
+> * 11.20 Talk: Jane Winters 
 
 > * 12.00 Lunch break
 
-> * 13.00 NLP & DH & RSE (Fede & Kaspar)
+> * 13.00 Historical Language Modeling (Fede & Kaspar)
 
 > * 13.30 From Zero to Binder (Sarah)
 
