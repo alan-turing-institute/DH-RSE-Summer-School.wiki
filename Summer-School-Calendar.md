@@ -26,6 +26,25 @@ Day 2 (27th of July)
 
 Day 3 (28th of July)
 
+> * 10.00 Intro and overview (Lucia)
+
+> * 10.15 Talk: Data Visualization: From Exploration to Storytelling to Participation (Ben)
+
+> * 11:00 Short break 
+
+> * 11:10 visualization using vistorian.net (Mashael)
+
+> * 12:00 Lunch
+
+> * 13:00 visualization using vistorian.net (Mashael)
+
+> * 14:00 Data Visualisation with R (Coding Activity - Lucia)
+
+> * 16.00 RSE Stories with Lucy Havens(15 mins talk and open discussion)
+
+> * 17.00 End of the day
+
+
 Day 4 (29th of July)
 
 > * 10.00 Intro and overview (Neil)
