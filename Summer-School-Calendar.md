@@ -32,11 +32,11 @@ Day 3 (28th of July)
 
 > * 11:00 Short break 
 
-> * 11:10 visualization using vistorian.net (Mashael)
+> * 11:10 Visualising using the Vistorian Demo (Mashael)
 
 > * 12:00 Lunch
 
-> * 13:00 visualization using vistorian.net (Mashael)
+> * 13:00 Visualising using the Vistorian Practical (Mashael)
 
 > * 14:00 Data Visualisation with R (Coding Activity - Lucia)
 
