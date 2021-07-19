@@ -24,6 +24,29 @@ Day 1 (26th of July)
 
 Day 2 (27th of July)
 
+> * 10:00 Intro + overview
+
+> * 10:10 Talk 1: Dr Alexis Litvine, Faculty of History, University of Cambridge - THOTH: Transcribing Historical Objects with Tabulated Handwriting (30 mins talk + 10 mins Qs)
+
+> * 10:50 Talk 2: Mahmoud Abdelrazek, McDonald Institute for Archaeological Research, University of Cambridge - MAEASaM: Mapping Africa’s Endangered Archaeological Sites and Monuments (30 mins talk + 10 mins Qs)
+
+> * 11:30 Biobreak/catch-up/switch-over
+
+> * 11:40 Introduction to software sustainability
+
+> * 12:15 Lunch
+
+> * 13:15 Coding task overview
+
+> * 13:30 Coding activity (with Andrea Kocsis as teaching assistant)
+
+> * 16:00 RSE Stories: Mary Chester-Kadwell, Cambridge University Library
+
+> * 16:15 Open discussion (with Mahmoud Abdelrazek joining the panel)
+
+> * 17:00 End
+
+
 Day 3 (28th of July)
 
 > * 10.00 Intro and overview (Lucia)
