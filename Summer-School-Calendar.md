@@ -1,6 +1,6 @@
+This is a general overview, for more info see the day to day programme linked below.
 
-
-Day 1 (26th of July)
+[Day 1](https://github.com/alan-turing-institute/DH-RSE-Summer-School/tree/main/Day%201) (26th of July)
 
 > * 10.00 Intro and overview (Fede)
 
@@ -22,7 +22,7 @@ Day 1 (26th of July)
 
 > * 17.00 End of the day
 
-Day 2 (27th of July)
+[Day 2](https://github.com/alan-turing-institute/DH-RSE-Summer-School/tree/main/Day%202) (27th of July)
 
 > * 10:00 Intro + overview
 
@@ -47,7 +47,7 @@ Day 2 (27th of July)
 > * 17:00 End
 
 
-Day 3 (28th of July)
+[Day 3](https://github.com/alan-turing-institute/DH-RSE-Summer-School/tree/main/Day%203) (28th of July)
 
 > * 10.00 Intro and overview (Lucia)
 
@@ -68,7 +68,7 @@ Day 3 (28th of July)
 > * 17.00 End of the day
 
 
-Day 4 (29th of July)
+[Day 4](https://github.com/alan-turing-institute/DH-RSE-Summer-School/tree/main/Day%204) (29th of July)
 
 > * 10.00 Intro and overview (Neil)
 
@@ -86,7 +86,7 @@ Day 4 (29th of July)
 
 > * 14:30 Review
 
-Day 5 (30th of July)
+[Day 5](https://github.com/alan-turing-institute/DH-RSE-Summer-School/tree/main/Day%205) (30th of July)
 
 > * 10.00 Intro and overview (Fede)
 
