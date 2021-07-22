@@ -17,4 +17,4 @@ This is a general overview, for more info see the day to day programme linked be
 
 [Day 4](https://github.com/alan-turing-institute/DH-RSE-Summer-School/tree/main/Day%204) (29th of July) organised by [King's Digital Lab](https://kdl.kcl.ac.uk).
 
-[Day 5](https://github.com/alan-turing-institute/DH-RSE-Summer-School/tree/main/Day%205) (30th of July) organised by the Turing [Research Engineering Group](https://www.turing.ac.uk/work-turing/research/research-engineering), the [Humanities and Data Science Interest Group](https://www.turing.ac.uk/research/interest-groups/humanities-and-data-science) and the [Living with Machines]
+[Day 5](https://github.com/alan-turing-institute/DH-RSE-Summer-School/tree/main/Day%205) (30th of July) organised by the Turing [Research Engineering Group](https://www.turing.ac.uk/work-turing/research/research-engineering), the [Humanities and Data Science Interest Group](https://www.turing.ac.uk/research/interest-groups/humanities-and-data-science) and the [Living with Machines](https://livingwithmachines.ac.uk/) team. 
